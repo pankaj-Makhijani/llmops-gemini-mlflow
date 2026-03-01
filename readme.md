@@ -447,9 +447,3 @@ Check for port conflicts on 5000, 5432, or 9000. Run `docker compose logs mlflow
 
 **Gemini API 429 errors**
 You have hit the rate limit. The backend retries automatically with exponential backoff (1s, 2s, 3s). If errors persist, check your quota in Google AI Studio.
-
----
-
-## Licence
-
-MIT
